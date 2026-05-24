@@ -11,6 +11,9 @@ Managing customer support and order modifications manually is incredibly time-co
 * **Database/CRM:** Google Sheets API
 * **Trigger:** Webhook (REST API)
 
+<img width="1909" height="861" alt="perfectProj1" src="https://github.com/user-attachments/assets/6e1a385d-1997-4e6c-bd5f-0ebbf7695abd" />
+
+
 ## ⚙️ How It Works
 1. **Webhook Trigger:** Listens for incoming HTTP POST requests containing a customer payload (Name, Email, Order ID, Message).
 2. **AI Intent Analysis:** The payload is sent to a strictly prompted Google Gemini AI Agent. The AI analyzes the unstructured text, determines the exact intent (e.g., Cancellation, Return, General Query), extracts the reasoning, and outputs a formatted JSON object.
