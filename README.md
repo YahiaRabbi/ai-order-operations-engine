@@ -12,6 +12,8 @@ Managing customer support and order modifications manually is incredibly time-co
 * **Trigger:** Webhook (REST API)
 
 <img width="1909" height="861" alt="perfectProj1" src="https://github.com/user-attachments/assets/6e1a385d-1997-4e6c-bd5f-0ebbf7695abd" />
+<img width="1919" height="820" alt="noorzaahGIT" src="https://github.com/user-attachments/assets/e52e73a1-60b5-4eaf-a053-e4326b42dcfa" />
+
 
 
 ## ⚙️ How It Works
